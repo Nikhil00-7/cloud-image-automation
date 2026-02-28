@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.sqlite3
+*.log
+*.env
+venv/
+.env/
+
+# Lambda build artifacts
+lambda/__pycache__/
+lambda/*.zip
+lambda/.venv/
+lambda/.mypy_cache/
+lambda/.pytest_cache/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars  # Do not commit your secrets
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+.terraform.lock.hcl
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+*.log
+
+# Misc
+*.bak
+*.swp
